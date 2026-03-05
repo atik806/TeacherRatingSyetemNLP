@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Rating System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Teacher Feedback System</h1>
+        <p class="subtitle">Submit your feedback and get an AI-powered rating!</p>
+
+        <textarea id="feedback" placeholder="Write your feedback about the teacher here..." rows="5"></textarea>
+        
+        <button id="analyzeBtn" onclick="SubmitFeedback()">
+            <span class="btn-text">Analyze Feedback</span>
+            <span class="loader hidden"></span>
+        </button>
+
+        <div id="result" class="result hidden">
+            <h2>Analysis Result</h2>
+            <div class="stars" id="stars"></div>
+            <p class="rating-text"><strong>Predicted Rating:</strong> <span id="rating">0</span>/5</p>
+            <p><strong>Sentiment:</strong> <span id="sentiment" class="sentiment-badge"></span></p>
+            <p class="avg-rating"><strong>Average Rating (all submissions):</strong> <span id="avg">0</span>/5</p>
+            <p class="total-submissions">Total submissions: <span id="total">0</span></p>
+        </div>
+        
+        <div id="error" class="error hidden"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
