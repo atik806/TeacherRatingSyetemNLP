@@ -1,4 +1,4 @@
-#Teacher Rating System
+##Teacher Rating System
 An AI-powered teacher feedback rating system that analyzes feedback in both English and Banglish languages, predicts ratings (1-5 stars), and determines sentiment.
 ## Features
 - **Bilingual Support**: Works with both English and Banglish (Romanized Bengali) feedback
